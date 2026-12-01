@@ -53,7 +53,7 @@ The telnet server for kOS requires the use of a
 recommend the following programs, although you can use others:
 
 For Windows
-  We recommend `Putty <http://www.putty.org/>`_, the free terminal emulator
+  We recommend `PuTTY <https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html>`_, the free terminal emulator
   for Windows, although any good terminal emulator should do the job, 
   provided it is capable of operating in an "XTERM - compatible" mode.
 
