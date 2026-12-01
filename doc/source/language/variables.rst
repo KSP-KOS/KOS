@@ -458,8 +458,7 @@ You care because in order to make a LOCK work even after the variables
 it's using in its expression go out of scope (which is necessary
 for LOCK STEERING or LOCK THROTTLE to work if done from inside
 a user function call or trigger body), locks need to preserve
-a thing called a "closure".
-( http://en.wikipedia.org/wiki/Closure_(computer_programming)
+a thing called a "closure": `<http://en.wikipedia.org/wiki/Closure_(computer_programming)>`_.
 
 When they do this, it means none of the local variables used
 in the function body they were declared in truly "go away" from
