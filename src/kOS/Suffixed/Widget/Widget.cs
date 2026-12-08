@@ -162,7 +162,7 @@ namespace kOS.Suffixed.Widget
                 textureCache.Add(relativePath, t);
             }
 
-            var r = new Texture2D(0, 0, TextureFormat.ARGB32, false);
+            var r = new Texture2D(2, 2, TextureFormat.ARGB32, false);
             string[] exts = {".png", "" };
             foreach (string ext in exts) {
                 string filename = path + ext;
