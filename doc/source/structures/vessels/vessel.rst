@@ -39,7 +39,7 @@ Vessels are also :ref:`Orbitable<orbitable>`, and as such have all the associate
     :attr:`MASS`                             :struct:`Scalar` (metric tons)  Mass of the ship
     :attr:`WETMASS`                          :struct:`Scalar` (metric tons)  Mass of the ship fully fuelled
     :attr:`DRYMASS`                          :struct:`Scalar` (metric tons)  Mass of the ship with no resources
-    :attr:`DYNAMICPRESSURE`                  :struct:`Scalar` (ATM's)        Air Pressure surrounding the vessel
+    :attr:`DYNAMICPRESSURE`                  :struct:`Scalar` (ATM's)        Dynamic pressure due to motion through air
     :attr:`Q`                                :struct:`Scalar` (ATM's)        Alias name for DYNAMICPRESSURE
     :attr:`VERTICALSPEED`                    :struct:`Scalar` (m/s)          How fast the ship is moving "up"
     :attr:`GROUNDSPEED`                      :struct:`Scalar` (m/s)          How fast the ship is moving "horizontally"
@@ -224,10 +224,12 @@ Vessels are also :ref:`Orbitable<orbitable>`, and as such have all the associate
     :type: :struct:`Scalar` (ATM's)
     :access: Get only
 
-    Returns what the air pressure is in the atmosphere surrounding the vessel.
-    The value is returned in units of sea-level Kerbin atmospheres.  Many
-    formulae expect you to plug in a value expressed in kiloPascals, or
-    kPA.  You can convert this value into kPa by multiplying it by
+    Returns the dynamic pressure in sea-level Kerbin atmospheres. Dynamic
+    pressure depends on the local atmospheric density and the square of the
+    vessel's speed relative to the air. A vessel at rest relative to the air
+    has zero dynamic pressure even when the ambient pressure is high.
+
+    To convert the result to kilopascals (kPa), multiply it by
     `constant:ATMtokPa`.
 
 .. attribute:: Vessel:Q
